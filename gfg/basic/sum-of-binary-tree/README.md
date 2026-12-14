@@ -39,7 +39,7 @@ Explanation: The sum of all the nodes is 1 + 2 + 4 = 7.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T05:42:27.575Z  
+**Submitted:** 2026-12-14T05:49:35.493Z  
 
 ```java
 /* Definition for Node
